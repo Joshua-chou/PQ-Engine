@@ -1,0 +1,52 @@
+# --- 编译输出目录 ---
+build/
+bin/
+lib/
+out/
+
+# --- IDE 配置文件 (Visual Studio) ---
+.vs/
+*.user
+*.sln
+*.vcxproj
+*.filters
+*.userosscache
+*.suo
+*.db
+*.opendb
+
+# --- CMake 缓存与临时文件 ---
+CMakeCache.txt
+CMakeFiles/
+CMakeSettings.json
+cmake_install.cmake
+install/
+CTestTestfile.cmake
+
+# --- vcpkg (依赖管理) ---
+vcpkg_installed/
+vcpkg/
+
+# --- 编译器临时文件 ---
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.o
+*.a
+*.so
+*.dylib
+
+# --- 日志与缓存 ---
+*.log
+*.tmp
+.cache/
+
+# --- 数据文件 (视情况而定) ---
+# 如果你的 parquet 文件很大，建议不要上传到 Git，让协作者手动下载
+# data/*.parquet
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db

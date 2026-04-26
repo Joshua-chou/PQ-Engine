@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "CMake Debug",
+            "type": "cppvsdbg", 
+            "request": "launch",
+            "cwd": "${workspaceFolder}", // 这一行确保 ./ 指向根目录
+            "program": "${command:cmake.launchTargetPath}"
+        }
+    ]
+}
